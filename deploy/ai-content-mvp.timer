@@ -1,0 +1,13 @@
+[Unit]
+Description=Schedule AI Content MVP on Tuesday and Wednesday at 12:30 Brazil time
+
+[Timer]
+OnCalendar=Tue *-*-* 12:30:00 America/Sao_Paulo
+OnCalendar=Wed *-*-* 12:30:00 America/Sao_Paulo
+AccuracySec=1min
+RandomizedDelaySec=0
+Persistent=false
+Unit=ai-content-mvp.service
+
+[Install]
+WantedBy=timers.target

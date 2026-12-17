@@ -1,0 +1,282 @@
+collection:
+  max_age_hours: 48
+  request_timeout: 15
+  user_agent: "AIContentBot/1.0"
+
+filter:
+  min_keyword_score: 2.0
+  max_articles_after_filter: 20
+  excluded_title_terms:
+    - "celular"
+    - "smartphone"
+    - "iphone"
+    - "oferta"
+    - "desconto"
+    - "cupom"
+    - "games"
+    - "console"
+    - "review"
+    - "melhores celulares"
+
+editorial:
+  default_topic: "Tecnologia e Negócios"
+  default_tags:
+    - "Technology"
+    - "Business Strategy"
+    - "Innovation"
+  topics:
+    - id: "ai"
+      label: "Inteligência Artificial"
+      keywords:
+        - "artificial intelligence"
+        - "inteligência artificial"
+        - "generative ai"
+        - "ia generativa"
+        - "machine learning"
+        - "large language model"
+        - "llm"
+        - "openai"
+        - "anthropic"
+        - "chatgpt"
+        - "gemini"
+      tags:
+        - "AI"
+        - "Artificial Intelligence"
+        - "Technology"
+        - "Business Strategy"
+        - "Innovation"
+    - id: "cybersecurity"
+      label: "Cibersegurança"
+      keywords:
+        - "cybersecurity"
+        - "cibersegurança"
+        - "ransomware"
+        - "data breach"
+        - "vulnerability"
+        - "vulnerabilidade"
+        - "zero-day"
+        - "phishing"
+        - "security"
+        - "segurança"
+      tags:
+        - "Cybersecurity"
+        - "Cyberattacks"
+        - "Threats"
+        - "Data Security"
+        - "Vulnerability Detection"
+        - "Technology"
+        - "Business Strategy"
+        - "Compliance"
+    - id: "cloud-data"
+      label: "Cloud, Dados e Infraestrutura"
+      keywords:
+        - "cloud computing"
+        - "cloud infrastructure"
+        - "cloud security"
+        - "data platform"
+        - "data fabric"
+        - "data governance"
+        - "database"
+        - "kubernetes"
+        - "devops"
+        - "observability"
+      tags:
+        - "Cloud Computing"
+        - "Cloud Services"
+        - "Data Strategy"
+        - "Data Analytics"
+        - "Technology"
+        - "Business Strategy"
+    - id: "software-development"
+      label: "Desenvolvimento de Software"
+      keywords:
+        - "software development"
+        - "software engineering"
+        - "developer"
+        - "programming"
+        - "open source"
+        - "api"
+        - "github"
+        - "devops"
+        - "platform engineering"
+      tags:
+        - "Software Development"
+        - "Coding"
+        - "Open Source"
+        - "Technology"
+        - "Innovation"
+        - "Business Strategy"
+    - id: "digital-transformation"
+      label: "Transformação Digital"
+      keywords:
+        - "digital transformation"
+        - "enterprise technology"
+        - "automation"
+        - "automação"
+        - "customer experience"
+        - "productivity"
+        - "produtividade"
+        - "future of work"
+      tags:
+        - "Automation"
+        - "Operational Efficiency"
+        - "Customer Experience"
+        - "Technology"
+        - "Business Strategy"
+        - "Innovation"
+
+ai:
+  model: "gpt-5.6-terra"
+  temperature_analysis: 0.3
+  temperature_generation: 0.7
+  analyze_max_body_chars: 4000
+  max_tokens_analysis: 3000
+  max_tokens_generation: 16000
+
+content_quality:
+  min_linkedin_chars: 700
+  target_article_words: 1000
+  min_article_words: 850
+  min_tags: 3
+  max_tags: 5
+
+image:
+  use_article_image: true
+  # Quando a fonte não fornece imagem, cria uma capa exclusiva por artigo.
+  generate_fallback_cover: true
+  # A capa padrão já está na biblioteca do WordPress; não precisa ir para a VPS.
+  default_image_path: ""
+  output_dir: "data/images"
+
+wordpress:
+  default_category_pt: "Inteligência Artificial"
+  default_category_en: "Artificial Intelligence"
+  default_author_username: "editor"
+  default_media_id: 570
+  post_status: "publish"
+  seo:
+    meta_description_key: "rank_math_description"
+    focus_keyword_key: "rank_math_focus_keyword"
+
+feeds:
+  - name: "VentureBeat AI"
+    url: "https://venturebeat.com/category/ai/feed/"
+    weight: 1.5
+    language: "en"
+
+  - name: "MIT Technology Review"
+    url: "https://www.technologyreview.com/feed/"
+    weight: 1.5
+    language: "en"
+
+  - name: "The Verge"
+    url: "https://www.theverge.com/rss/index.xml"
+    weight: 1.2
+    language: "en"
+
+  - name: "Ars Technica"
+    url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
+    weight: 1.3
+    language: "en"
+
+  - name: "OpenAI Blog"
+    url: "https://openai.com/blog/rss.xml"
+    weight: 2.0
+    language: "en"
+
+  - name: "Hugging Face Blog"
+    url: "https://huggingface.co/blog/feed.xml"
+    weight: 1.3
+    language: "en"
+
+  - name: "Exame"
+    url: "https://exame.com/feed/"
+    weight: 1.0
+    language: "pt"
+
+  - name: "Tecnoblog"
+    url: "https://tecnoblog.net/feed/"
+    weight: 0.9
+    language: "pt"
+
+  - name: "Olhar Digital"
+    url: "https://olhardigital.com.br/editorias/inteligencia-artificial/feed/"
+    weight: 0.9
+    language: "pt"
+
+keywords:
+  primary:
+    - "artificial intelligence"
+    - "inteligência artificial"
+    - "machine learning"
+    - "deep learning"
+    - "large language model"
+    - "llm"
+    - "gpt"
+    - "claude"
+    - "gemini"
+    - "chatgpt"
+    - "openai"
+    - "anthropic"
+    - "generative ai"
+    - "ia generativa"
+    - "neural network"
+    - "transformer"
+    - "foundation model"
+    - "multimodal"
+    - "autonomous agent"
+    - "agente autônomo"
+
+  secondary:
+    - "automation"
+    - "automação"
+    - "robotics"
+    - "robótica"
+    - "natural language processing"
+    - "nlp"
+    - "computer vision"
+    - "reinforcement learning"
+    - "fine-tuning"
+    - "embedding"
+    - "vector database"
+    - "rag"
+    - "retrieval augmented"
+    - "ai safety"
+    - "alignment"
+    - "inference"
+    - "training"
+    - "benchmark"
+    - "model"
+    - "dataset"
+    - "enterprise ai"
+    - "copilot"
+    - "ai regulation"
+    - "regulação ia"
+    - "productivity"
+    - "produtividade"
+    - "cybersecurity"
+    - "cibersegurança"
+    - "ransomware"
+    - "data breach"
+    - "zero-day"
+    - "cloud computing"
+    - "cloud infrastructure"
+    - "cloud security"
+    - "data governance"
+    - "data fabric"
+    - "kubernetes"
+    - "devops"
+    - "observability"
+    - "software development"
+    - "software engineering"
+    - "open source"
+    - "digital transformation"
+    - "enterprise technology"
+
+scoring:
+  primary_in_title: 3.0
+  primary_in_summary: 1.5
+  secondary_in_title: 1.0
+  secondary_in_summary: 0.5
+  weight_bonus_threshold: 1.4
+  weight_bonus: 1.0

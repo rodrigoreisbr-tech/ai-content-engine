@@ -1,0 +1,35 @@
+[Unit]
+Description=AI Content MVP bilingual WordPress publisher
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=ai-content
+Group=ai-content
+WorkingDirectory=/opt/ai-content-mvp/current
+EnvironmentFile=/etc/ai-content-mvp.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=SAVE_LOCAL_OUTPUTS=false
+Environment=TEMP_IMAGE_DIR=/run/ai-content-mvp/images
+ExecStart=/opt/ai-content-mvp/venv/bin/python main.py --mode review --limit 5
+RuntimeDirectory=ai-content-mvp
+RuntimeDirectoryMode=0700
+UMask=0077
+Nice=10
+IOSchedulingClass=idle
+MemoryMax=512M
+CPUQuota=60%
+TimeoutStartSec=3h
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

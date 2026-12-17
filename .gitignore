@@ -1,0 +1,65 @@
+# ── Credenciais e variáveis de ambiente ──────────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+
+# ── Dados gerados pelo sistema ───────────────────────────────────
+data/db/
+data/outputs/
+data/images/
+!data/images/default.jpg        # manter imagem padrão, se existir
+
+# ── Banco de dados ───────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Logs ─────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# ── Ambientes virtuais ───────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Build e distribuição ─────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ── Ferramentas de teste e cobertura ─────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── IDEs ─────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+
+# ── macOS ────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Jupyter (se usar notebooks futuramente) ───────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Mypy / type checkers ─────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
