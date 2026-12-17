@@ -103,4 +103,4 @@ Feeds, keywords, topics, models, quality thresholds and WordPress defaults are a
 
 ---
 
-Built by [Rodrigo Reis](https://www.linkedin.com/in/rodrigoreisbr/). Licensed under MIT.
+Built by [Rodrigo Reis](https://www.linkedin.com/in/rodrigoreisbr/). Licensed under MIT. · More projects and case studies at [godatablue.com](https://www.godatablue.com/en/projects/)
